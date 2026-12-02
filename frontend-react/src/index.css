@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', 'Ebrima', 'Nyala', system-ui, sans-serif;
+    background-color: #F7F6F2;
+    color: #14231D;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Fine Ethiopian woven Tilet-inspired geometric accent bar */
+.tilet-accent-strip {
+  height: 4px;
+  background: repeating-linear-gradient(
+    90deg,
+    #0F3D2E 0px,
+    #0F3D2E 28px,
+    #C88A1E 28px,
+    #C88A1E 44px,
+    #B42318 44px,
+    #B42318 52px,
+    #C88A1E 52px,
+    #C88A1E 68px
+  );
+}

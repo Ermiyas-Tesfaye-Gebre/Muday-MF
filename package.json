@@ -1,0 +1,18 @@
+{
+  "name": "muday-sacco-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MUDAY SAVING AND CREDIT COOPERATIVE (ሙዳይ ብድር እና ቁጠባ ኃላፊነቱ የተወሰነ የህብረት ስራ ማህበር) — Multilingual Web Portal, 15-Region Categorization, Payment Verification & Multi-Channel Notification Platform",
+  "scripts": {
+    "install:all": "npm --prefix backend-nodejs install && npm --prefix frontend-react install",
+    "db:migrate": "npm --prefix backend-nodejs run migrate",
+    "db:seed": "npm --prefix backend-nodejs run seed",
+    "db:setup": "npm --prefix backend-nodejs run db:setup",
+    "dev:backend": "npm --prefix backend-nodejs run dev",
+    "dev:frontend": "npm --prefix frontend-react run dev",
+    "start:backend": "npm --prefix backend-nodejs start",
+    "build:frontend": "npm --prefix frontend-react run build",
+    "test:backend": "npm --prefix backend-nodejs test",
+    "test:all-apis": "npm --prefix backend-nodejs run test:all-apis"
+  }
+}
